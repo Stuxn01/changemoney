@@ -1,0 +1,17 @@
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\bin\Debug\net8.0-windows\Pul_Xirdalama.exe
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\bin\Debug\net8.0-windows\Pul_Xirdalama.deps.json
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\bin\Debug\net8.0-windows\Pul_Xirdalama.runtimeconfig.json
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\bin\Debug\net8.0-windows\Pul_Xirdalama.dll
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\bin\Debug\net8.0-windows\Pul_Xirdalama.pdb
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.Form1.resources
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.Properties.Resources.resources
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.csproj.GenerateResource.cache
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.AssemblyInfoInputs.cache
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.AssemblyInfo.cs
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.csproj.CoreCompileInputs.cache
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.dll
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\refint\Pul_Xirdalama.dll
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.pdb
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\Pul_Xirdalama.genruntimeconfig.cache
+C:\Users\Nihat\Desktop\C# projects\Pul_Xirdalama\obj\Debug\net8.0-windows\ref\Pul_Xirdalama.dll
